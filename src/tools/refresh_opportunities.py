@@ -10,7 +10,7 @@ class RefreshOpportunitiesInput(BaseModel):
         default=1, ge=1, le=7,
         description="How many days back to look for new notices. Use 1 unless the user asks for more.")
     max_pages: int | None = Field(
-        default=None, ge=1, le=7,
+        default=3, ge=1, le=7,
         description="The maximum number of pages to search through on sam.gov. No limit to pages until the quota is met if left as None.")
 
 
